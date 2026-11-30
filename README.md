@@ -17,6 +17,9 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-006699?style=for-the-badge&logo=xml&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 
 **Frameworks & Libraries**
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
@@ -27,6 +30,10 @@
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 ![EJS](https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Auth.js](https://img.shields.io/badge/Auth.js-252525?style=for-the-badge)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
 
 **Databases & Tooling**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -37,6 +44,11 @@
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=black)
 ![Babel](https://img.shields.io/badge/Babel-F9DC3E?style=for-the-badge&logo=babel&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Swagger / OpenAPI](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-173648?style=for-the-badge&logo=swagger&logoColor=white)
+![Supertest](https://img.shields.io/badge/Supertest-333333?style=for-the-badge)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=for-the-badge&logo=lighthouse&logoColor=white)
 
 **DevOps, Servers & Cloud**
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
@@ -53,7 +65,3 @@
 | :--- | :--- | :--- |
 | **[InsureShield](https://github.com/LuthandoNgombane/InsureShield)** | AI-powered micro-insurance platform featuring real-time risk underwriting, automated claim evaluation, live countdown timers, and multi-currency exchange conversion. | JavaScript (ES6+), Vite, Gemini API, Open ER-API, LocalStorage |
 | **[NeighbourShare](https://neighbourshare-nu.vercel.app)** · [Source code](https://github.com/LuthandoNgombane/wdd430-team-project) | WDD 430 team project that helps neighbours list, browse, and request to borrow specialty items. I set up the PostgreSQL database and implemented the borrowing request API and form. | Next.js, React, TypeScript, Tailwind CSS, Neon PostgreSQL, Vercel |
-
----
-
-📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/luthandongombane/) | [Email](mailto:luthandongombane2@gmail.com)
