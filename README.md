@@ -65,3 +65,4 @@
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[InsureShield](https://github.com/LuthandoNgombane/InsureShield)** | AI-powered micro-insurance platform featuring real-time risk underwriting, automated claim evaluation, live countdown timers, and multi-currency exchange conversion. | JavaScript (ES6+), Vite, Gemini API, Open ER-API, LocalStorage |
+| **[NeighbourShare](https://neighbourshare-nu.vercel.app/)** · [Source code](https://github.com/LuthandoNgombane/wdd430-team-project) | A community item-sharing app where neighbours can list items they’re willing to lend, browse local listings, and request to borrow tools, equipment, and other specialty items. | Next.js, React, TypeScript, Tailwind CSS, Neon PostgreSQL, Vercel |
