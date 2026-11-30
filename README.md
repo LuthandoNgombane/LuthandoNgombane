@@ -35,6 +35,9 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=black)
+![Babel](https://img.shields.io/badge/Babel-F9DC3E?style=for-the-badge&logo=babel&logoColor=black)
 
 **DevOps, Servers & Cloud**
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
@@ -45,11 +48,12 @@
 
 ---
 
-### 🚀 Highlighted Project
+### 🚀 Highlighted Projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[InsureShield](https://github.com/LuthandoNgombane/InsureShield)** | AI-powered micro-insurance platform featuring real-time risk underwriting, automated claim evaluation, live countdown timers, and multi-currency exchange conversion. | JavaScript (ES6+), Vite, Gemini API, Open ER-API, LocalStorage |
+| **[NeighbourShare](https://neighbourshare-nu.vercel.app)** · [Source code](https://github.com/LuthandoNgombane/wdd430-team-project) | WDD 430 team project that helps neighbours list, browse, and request to borrow specialty items. I set up the PostgreSQL database and implemented the borrowing request API and form. | Next.js, React, TypeScript, Tailwind CSS, Neon PostgreSQL, Vercel |
 
 ---
 
