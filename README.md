@@ -31,10 +31,13 @@
 ![Auth.js](https://img.shields.io/badge/Auth.js-252525?style=for-the-badge)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![bcrypt](https://img.shields.io/badge/bcrypt-338040?style=for-the-badge)
+![express-session](https://img.shields.io/badge/express--session-333333?style=for-the-badge)
 
 **Databases & Tooling**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![MySQL Workbench](https://img.shields.io/badge/MySQL%20Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
@@ -45,6 +48,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Swagger / OpenAPI](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-173648?style=for-the-badge&logo=swagger&logoColor=white)
 ![Supertest](https://img.shields.io/badge/Supertest-333333?style=for-the-badge)
+![MongoDB Memory Server](https://img.shields.io/badge/MongoDB%20Memory%20Server-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=for-the-badge&logo=lighthouse&logoColor=white)
 
 **DevOps, Servers & Cloud**
@@ -61,4 +65,3 @@
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[InsureShield](https://github.com/LuthandoNgombane/InsureShield)** | AI-powered micro-insurance platform featuring real-time risk underwriting, automated claim evaluation, live countdown timers, and multi-currency exchange conversion. | JavaScript (ES6+), Vite, Gemini API, Open ER-API, LocalStorage |
-| **[NeighbourShare](https://neighbourshare-nu.vercel.app)** · [Source code](https://github.com/LuthandoNgombane/wdd430-team-project) | A community item-sharing app where neighbours can list items they’re willing to lend, browse local listings, and request to borrow tools, equipment, and other specialty items. | Next.js, React, TypeScript, Tailwind CSS, Neon PostgreSQL, Vercel |
